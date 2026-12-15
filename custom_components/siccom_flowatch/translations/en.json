@@ -1,0 +1,95 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Condensate pumps",
+        "description": "Addresses to scan for pumps: single addresses or ranges such as 192.168.255.1-10, separated by commas.",
+        "data": {
+          "hosts": "Addresses"
+        }
+      }
+    },
+    "error": {
+      "invalid_hosts": "Invalid address list",
+      "no_pumps": "No pump answered on these addresses"
+    },
+    "abort": {
+      "already_configured": "Already configured"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "cycles": {
+        "name": "Cycles"
+      },
+      "running_hours": {
+        "name": "Running Hours"
+      },
+      "pump_temperature": {
+        "name": "Pump Temperature"
+      },
+      "water_temperature": {
+        "name": "Water Temperature"
+      },
+      "high_temperature_alarms": {
+        "name": "High Temperature Alarms"
+      },
+      "overheating_alarms": {
+        "name": "Overheating Alarms"
+      },
+      "ice_alarms": {
+        "name": "Ice Alarms"
+      },
+      "high_level_alarms": {
+        "name": "High Level Alarms"
+      },
+      "high_temperature_alarm_threshold": {
+        "name": "High Temperature Alarm Threshold"
+      },
+      "overheat_temperature_alarm_threshold": {
+        "name": "Overheat Temperature Alarm Threshold"
+      },
+      "ice_temperature_alarm_threshold": {
+        "name": "Ice Temperature Alarm Threshold"
+      },
+      "last_maintenance": {
+        "name": "Last Maintenance"
+      },
+      "first_service_date": {
+        "name": "First Service Date"
+      },
+      "firmware_version": {
+        "name": "Firmware Version"
+      }
+    },
+    "binary_sensor": {
+      "high_temperature_alarm_state": {
+        "name": "High Temperature Alarm State"
+      },
+      "overheating_alarm_state": {
+        "name": "Overheating Alarm State"
+      },
+      "high_level_alarm_state": {
+        "name": "High Level Alarm State"
+      },
+      "ice_alarm_state": {
+        "name": "Ice Alarm State"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Condensate pumps",
+        "description": "Addresses to scan for pumps: single addresses or ranges such as 192.168.255.1-10, separated by commas.",
+        "data": {
+          "hosts": "Addresses"
+        }
+      }
+    },
+    "error": {
+      "invalid_hosts": "Invalid address list",
+      "no_pumps": "No pump answered on these addresses"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "domain": "siccom_flowatch",
+  "name": "SICCOM mini Flowatch 3",
+  "codeowners": [
+    "@nunomcruz"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/nunomcruz/ha-siccom-flowatch",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/nunomcruz/ha-siccom-flowatch/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
